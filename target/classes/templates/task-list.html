@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Task List</title>
+</head>
+<body>
+
+    <h1>Task Tracker</h1>
+
+    <a href="/tasks/new">+ Add New Task</a>
+
+    <hr/>
+
+    <p th:if="${#lists.isEmpty(tasks)}">No tasks yet. Add one above!</p>
+
+    <ul th:if="${!#lists.isEmpty(tasks)}">
+        <li th:each="task : ${tasks}">
+            <a th:href="@{/tasks/{id}(id=${task.id})}" th:text="${task.title}">Task Title</a>
+            - Status:
+            <span th:if="${task.completed}">Done</span>
+            <span th:if="${!task.completed}">Pending</span>
+            &nbsp;
+
+            <!-- Toggle button -->
+            <form th:action="@{/tasks/{id}/toggle(id=${task.id})}" method="post" style="display:inline">
+                <button type="submit" th:text="${task.completed} ? 'Mark as Pending' : 'Mark as Done'">Toggle</button>
+            </form>
+
+            &nbsp;
+
+            <!-- Delete button -->
+            <form th:action="@{/tasks/{id}/delete(id=${task.id})}" method="post" style="display:inline"
+                  onsubmit="return confirm('Delete this task?')">
+                <button type="submit">Delete</button>
+            </form>
+        </li>
+    </ul>
+
+</body>
+</html>
