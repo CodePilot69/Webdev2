@@ -1,0 +1,17 @@
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\dto\ErrorResponse.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\dto\CategoryResponseDTO.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\controller\CategoryController.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\repository\ProductRepository.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\service\ProductService.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\dto\ProductRequestDTO.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\service\CategoryService.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\dto\ProductResponseDTO.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\repository\CategoryRepository.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\dto\CategoryRequestDTO.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\ProductcatalogApplication.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\exception\ResourceNotFoundException.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\model\Category.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\model\Product.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\controller\ProductController.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\model\ProductStatus.java
+C:\Users\USER\Downloads\webbdev2\webdev2-midterms\src\main\java\com\nico\productcatalog\exception\GlobalExceptionHandler.java
